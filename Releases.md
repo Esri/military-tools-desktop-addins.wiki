@@ -1,0 +1,21 @@
+This page is intended to record/track the major releases and associated dependencies/versions. These release items should correspond with those on the [ArcGIS for Defense Download Site.](http://appsforms.esri.com/products/download/#ArcGIS_for_Defense)
+
+## Version 1.0
+
+Title: Military Tools for ArcGIS
+
+Version: 1.0  
+
+Included Components/Versions  
+
+| Repo | Version | Link: |
+|--- | --- | --- |
+| military-symbol-editor-addin-wpf | 2.0.0 | https://github.com/Esri/military-symbol-editor-addin-wpf |
+| coordinate-conversion-addin-dotnet | 2.0.0 | https://github.com/Esri/coordinate-conversion-addin-dotnet |
+| distance-direction-addin-dotnet | 2.0.0 | https://github.com/Esri/distance-direction-addin-dotnet |
+| visibility-addin-dotnet | 2.0.0 | https://github.com/Esri/visibility-addin-dotnet |
+| solutions-webappbuilder-widgets* | 2.0.0 | https://github.com/Esri/solutions-webappbuilder-widgets |
+| military-tools-geoprocessing-toolbox | 1.0.0 | https://github.com/Esri/military-tools-geoprocessing-toolbox |
+| military-tools-desktop-addins | 1.0.0 | https://github.com/Esri/military-tools-desktop-addins |
+
+ 
