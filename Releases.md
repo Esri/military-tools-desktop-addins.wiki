@@ -10,12 +10,14 @@ Included Components/Versions
 
 | Repo | Version | Link: |
 |--- | --- | --- |
-| military-symbol-editor-addin-wpf | 2.0.0 | https://github.com/Esri/military-symbol-editor-addin-wpf |
 | coordinate-conversion-addin-dotnet | 2.0.0 | https://github.com/Esri/coordinate-conversion-addin-dotnet |
 | distance-direction-addin-dotnet | 2.0.0 | https://github.com/Esri/distance-direction-addin-dotnet |
-| visibility-addin-dotnet | 2.0.0 | https://github.com/Esri/visibility-addin-dotnet |
-| solutions-webappbuilder-widgets* | 2.0.0 | https://github.com/Esri/solutions-webappbuilder-widgets |
+| military-symbol-editor-addin-wpf | 2.0.0 | https://github.com/Esri/military-symbol-editor-addin-wpf |
 | military-tools-geoprocessing-toolbox | 1.0.0 | https://github.com/Esri/military-tools-geoprocessing-toolbox |
 | military-tools-desktop-addins | 1.0.0 | https://github.com/Esri/military-tools-desktop-addins |
+| solutions-webappbuilder-widgets | 2.0.0 | https://github.com/Esri/solutions-webappbuilder-widgets |
+| visibility-addin-dotnet | 2.0.0 | https://github.com/Esri/visibility-addin-dotnet |
+
+
 
  
