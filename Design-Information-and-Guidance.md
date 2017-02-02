@@ -15,8 +15,8 @@ Currently these component repos are:
 
 The Pro combined add-in design is straight-forward and uses the Pro SDK's ability to combine and configure controls in the add-in project's [DAML file](https://github.com/Esri/arcgis-pro-sdk/wiki/ArcGIS%20Pro%20DAML%20ID%20Reference). 
 
-See the Pro add-in [project folder](https://github.com/ArcGIS/military-tools-desktop-addins/tree/dev/source/MilitaryToolsForArcGISPro
-) and [DAML file](https://github.com/ArcGIS/military-tools-desktop-addins/blob/dev/source/MilitaryToolsForArcGISPro/Config.daml) for more information
+See the Pro add-in [project folder](https://github.com/Esri/military-tools-desktop-addins/tree/dev/source/MilitaryToolsForArcGISPro
+) and [DAML file](https://github.com/Esri/military-tools-desktop-addins/blob/dev/source/MilitaryToolsForArcGISPro/Config.daml) for more information
 
 #### Adding New Components to the Pro Add-in
 
@@ -28,7 +28,7 @@ To add new or additional components:
 
 ### ArcMap Add-in Design
 
-The ArcMap combined add-in design is slightly more involved than the Pro design above. This is because the controls referenced in the ArcMap add-in are required to exist in the same project. For this reason, proxy classes must be created to wrap any component controls external to the add-in assembly. For more information, see an example of a [proxy class for a tool control.](https://github.com/ArcGIS/military-tools-desktop-addins/blob/dev/source/MilitaryToolsForArcMap/ddMapTool.cs)    
+The ArcMap combined add-in design is slightly more involved than the Pro design above. This is because the controls referenced in the ArcMap add-in are required to exist in the same project. For this reason, proxy classes must be created to wrap any component controls external to the add-in assembly. For more information, see an example of a [proxy class for a tool control.](https://github.com/Esri/military-tools-desktop-addins/blob/dev/source/MilitaryToolsForArcMap/ddMapTool.cs)    
 
 #### Adding New Components to the ArcMap Add-in
 
