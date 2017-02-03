@@ -8,7 +8,7 @@ Version: 1.0
 
 Included Components/Versions  
 
-| Repo | Version/Release | Repo |
+| Repo Name | Version/Release | Repo Link |
 |--- | --- | --- | 
 | coordinate-conversion-addin-dotnet | [2.0.0](https://github.com/Esri/coordinate-conversion-addin-dotnet/releases/tag/v2.0) | https://github.com/Esri/coordinate-conversion-addin-dotnet | 
 | distance-direction-addin-dotnet | [2.0.0](https://github.com/Esri/distance-direction-addin-dotnet/releases/tag/v2.0) | https://github.com/Esri/distance-direction-addin-dotnet |
