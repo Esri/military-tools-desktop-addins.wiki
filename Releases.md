@@ -12,7 +12,7 @@ Included Components/Versions
 |--- | --- | --- | 
 | coordinate-conversion-addin-dotnet | [2.0.0](https://github.com/Esri/coordinate-conversion-addin-dotnet/releases/tag/v2.0) | https://github.com/Esri/coordinate-conversion-addin-dotnet/tree/master | 
 | distance-direction-addin-dotnet | [2.0.0](https://github.com/Esri/distance-direction-addin-dotnet/releases/tag/v2.0) | https://github.com/Esri/distance-direction-addin-dotnet/tree/master |
-| military-symbol-editor-addin-wpf | [2.0.0](https://github.com/Esri/military-symbol-editor-addin-wpf/releases/tag/v2.0) | https://github.com/Esri/military-symbol-editor-addin-wpf |
+| military-symbol-editor-addin-wpf | [2.0.0](https://github.com/Esri/military-symbol-editor-addin-wpf/releases/tag/v2.0) | https://github.com/Esri/military-symbol-editor-addin-wpf/tree/master |
 | military-tools-geoprocessing-toolbox | [1.0.0](https://github.com/Esri/military-tools-geoprocessing-toolbox/releases/tag/v1.0) | https://github.com/Esri/military-tools-geoprocessing-toolbox |
 | military-tools-desktop-addins | [1.0.0](https://github.com/Esri/military-tools-desktop-addins/releases/tag/v1.0) | https://github.com/Esri/military-tools-desktop-addins |
 | solutions-webappbuilder-widgets | [2.0.0](https://github.com/Esri/solutions-webappbuilder-widgets/releases/tag/v2.0-for-mt-1.0) | https://github.com/Esri/solutions-webappbuilder-widgets |
