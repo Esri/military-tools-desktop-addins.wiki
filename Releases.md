@@ -22,8 +22,6 @@ Included Components/Versions
 
 ## Version 1.1 / June, 2017
 
-### DRAFT
-
 Title: Military Tools for ArcGIS
 
 Date: June, 2017
