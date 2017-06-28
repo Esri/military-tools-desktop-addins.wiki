@@ -58,7 +58,7 @@ Included Components/Versions
 | DistanceAndDirection.esriAddInX (Pro) | 3.0 | Pro 2.0+ | [distance-direction-addin-dotnet](https://github.com/Esri/distance-direction-addin-dotnet/tree/master) | 
 | MilitarySymbolEditor.esriAddinX (Pro) | 3.0 | Pro 2.0+ | [military-symbol-editor-addin-wpf]( https://github.com/Esri/military-symbol-editor-addin-wpf/tree/master) | 
 | Military Tools Geoprocessing Toolbox (ArcMap) | 2.0 | ArcMap 10.3.1+ | [military-tools-geoprocessing-toolbox]( https://github.com/Esri/military-tools-geoprocessing-toolbox/tree/master) | 
-| Military Tools Geoprocessing Toolbox (Pro) | 2.0 | Pro 2.0+ | [military-tools-geoprocessing-toolbox]( https://github.com/Esri/military-tools-geoprocessing-toolbox/tree/master) | 
+| Military Tools Geoprocessing Toolbox (Pro) | 2.0 | Pro 1.4+ | [military-tools-geoprocessing-toolbox]( https://github.com/Esri/military-tools-geoprocessing-toolbox/tree/master) | 
 | MilitaryToolsforArcMap.esriAddIn (ArcMap) | 2.0 | ArcMap 10.3.1+ | [military-tools-desktop-addins]( https://github.com/Esri/military-tools-desktop-addins/tree/master) | 
 | MilitaryToolsforArcGISPro.esriAddinX (Pro) | 2.0 | Pro 2.0+ | [military-tools-desktop-addins]( https://github.com/Esri/military-tools-desktop-addins/tree/master) | 
 | Military Tools Web App Builder Widgets | 2.1.1 | WAB Dev 2.5 | [solutions-webappbuilder-widgets]( https://github.com/Esri/solutions-webappbuilder-widgets/tree/master) |
