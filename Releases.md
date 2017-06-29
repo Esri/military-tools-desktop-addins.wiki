@@ -53,7 +53,8 @@ Included Components/Versions
 | Component | Version | ArcGIS Version(s) | Repo Name/Link |
 |--- | --- | --- | --- | 
 | CoordinateConversion.esriAddIn (ArcMap) | 2.1.1 | ArcMap 10.3.1+ | [coordinate-conversion-addin-dotnet]( https://github.com/Esri/coordinate-conversion-addin-dotnet/tree/master) | 
-| CoordinateConversion.esriAddInX (Pro) | 3.0 | Pro 2.0+ | [coordinate-conversion-addin-dotnet]( https://github.com/Esri/coordinate-conversion-addin-dotnet/tree/master) | 
+| CoordinateConversion.esriAddInX (Pro) | 3.0 | Pro 2.0+ | [coordinate-conversion-addin-dotnet]( https://github.com/Esri/coordinate-conversion-addin-dotnet/tree/master) |
+| CoordinateConversion.esriAddInX (Pro) | 2.1 | Pro 1.4-1.4.1 | [coordinte-conversion-addin-dotnet](https://github.com/Esri/coordinate-conversion-addin-dotnet/tree/v2.1) | 
 | DistanceAndDirection.esriAddIn (ArcMap) | 2.1.1 | ArcMap 10.3.1+ |  [distance-direction-addin-dotnet]( https://github.com/Esri/distance-direction-addin-dotnet/tree/master) | 
 | DistanceAndDirection.esriAddInX (Pro) | 3.0 | Pro 2.0+ | [distance-direction-addin-dotnet](https://github.com/Esri/distance-direction-addin-dotnet/tree/master) | 
 | MilitarySymbolEditor.esriAddinX (Pro) | 3.0 | Pro 2.0+ | [military-symbol-editor-addin-wpf]( https://github.com/Esri/military-symbol-editor-addin-wpf/tree/master) | 
