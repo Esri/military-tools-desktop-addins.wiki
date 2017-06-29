@@ -57,7 +57,9 @@ Included Components/Versions
 | CoordinateConversion.esriAddInX (Pro) | 2.1 | Pro 1.4-1.4.1 | [coordinte-conversion-addin-dotnet](https://github.com/Esri/coordinate-conversion-addin-dotnet/tree/v2.1) | 
 | DistanceAndDirection.esriAddIn (ArcMap) | 2.1.1 | ArcMap 10.3.1+ |  [distance-direction-addin-dotnet]( https://github.com/Esri/distance-direction-addin-dotnet/tree/master) | 
 | DistanceAndDirection.esriAddInX (Pro) | 3.0 | Pro 2.0+ | [distance-direction-addin-dotnet](https://github.com/Esri/distance-direction-addin-dotnet/tree/master) | 
-| MilitarySymbolEditor.esriAddinX (Pro) | 3.0 | Pro 2.0+ | [military-symbol-editor-addin-wpf]( https://github.com/Esri/military-symbol-editor-addin-wpf/tree/master) | 
+| DistanceAndDirection.esriAddInX (Pro) | 2.1 | Pro 1.4-1.4.1 | [distance-direction-addin-dotnet](https://github.com/Esri/distance-direction-addin-dotnet/tree/v2.1) | 
+| MilitarySymbolEditor.esriAddinX (Pro) | 3.0 | Pro 2.0+ | [military-symbol-editor-addin-wpf]( https://github.com/Esri/military-symbol-editor-addin-wpf/tree/master) |
+| MilitarySymbolEditor.esriAddinX (Pro) | 2.1 | Pro 1.4-1.4.1 | [military-symbol-editor-addin-wpf]( https://github.com/Esri/military-symbol-editor-addin-wpf/tree/v2.1) | 
 | Military Tools Geoprocessing Toolbox (ArcMap) | 1.2 | ArcMap 10.3.1+ | [military-tools-geoprocessing-toolbox]( https://github.com/Esri/military-tools-geoprocessing-toolbox/tree/master) | 
 | Military Tools Geoprocessing Toolbox (Pro) | 1.2 | Pro 1.4+ | [military-tools-geoprocessing-toolbox]( https://github.com/Esri/military-tools-geoprocessing-toolbox/tree/master) | 
 | MilitaryToolsforArcMap.esriAddIn (ArcMap) | 2.0 | ArcMap 10.3.1+ | [military-tools-desktop-addins]( https://github.com/Esri/military-tools-desktop-addins/tree/master) | 
@@ -65,3 +67,4 @@ Included Components/Versions
 | Military Tools Web App Builder Widgets | 2.1.1 | WAB Dev 2.2+ | [solutions-webappbuilder-widgets]( https://github.com/Esri/solutions-webappbuilder-widgets/tree/master) |
 | Visibility.esriAddIn (ArcMap) | 2.1.1 | ArcMap 10.3.1+ | [visibility-addin-dotnet]( https://github.com/Esri/visibility-addin-dotnet/tree/master) | 
 | Visibility.esriAddInX (Pro) | 3.0 | Pro 2.0+ | [visibility-addin-dotnet]( https://github.com/Esri/military-tools-desktop-addins/tree/master) | 
+| Visibility.esriAddInX (Pro) | 2.1 | Pro 1.4-1.4.1 | [visibility-addin-dotnet]( https://github.com/Esri/visibility-addin-dotnet/tree/v2.1) | 
