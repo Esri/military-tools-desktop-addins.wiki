@@ -20,11 +20,11 @@ Included Components/Versions
 | solutions-webappbuilder-widgets | [2.0.0](https://github.com/Esri/solutions-webappbuilder-widgets/releases/tag/v2.0-for-mt-1.0) | https://github.com/Esri/solutions-webappbuilder-widgets/tree/master |
 | visibility-addin-dotnet | [2.0.0](https://github.com/Esri/visibility-addin-dotnet/releases/tag/v2.0) | https://github.com/Esri/visibility-addin-dotnet/tree/master |
 
-## Version 1.1 / June, 2017
+## Version 1.1 / May, 2017
 
 Title: Military Tools for ArcGIS
 
-Date: June, 2017
+Date: May, 2017
 
 Version: 1.1  
 
@@ -40,11 +40,11 @@ Included Components/Versions
 | solutions-webappbuilder-widgets | [2.1](https://github.com/Esri/solutions-webappbuilder-widgets/releases/tag/v2.1-for-mt-1.0) | https://github.com/Esri/solutions-webappbuilder-widgets/tree/master |
 | visibility-addin-dotnet | [2.1](https://github.com/Esri/visibility-addin-dotnet/releases/tag/v2.1) | https://github.com/Esri/visibility-addin-dotnet/tree/master |
 
-## Version 2.0 / July, 2017 (DRAFT)
+## Version 2.0 / June, 2017
 
 Title: Military Tools for ArcGIS
 
-Date: July, 2017
+Date: June, 2017
 
 Version: 2.0 
 
