@@ -7,6 +7,4 @@ This wiki is intended to provide addition information about the Military Tools f
 Current sections include:
 
 1. [Design Information and Guidance](../wiki/Design-Information-and-Guidance)
-2. [Releases](../wiki/Releases)
-
- 
+2. [Releases](../wiki/Military-Tools-Releases-and-Versions)  
