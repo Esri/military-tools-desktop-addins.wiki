@@ -1,10 +1,10 @@
 This page is intended to record/track the major releases and associated dependencies/versions. These release items should correspond with those on the [ArcGIS for Defense Download Site.](http://appsforms.esri.com/products/download/#ArcGIS_for_Defense)
 
-## April, 2018
+## June, 2018
 
 Title: Military Tools for ArcGIS
 
-Date: April, 2018
+Date: June, 2018
 
 Included Components/Versions  
 
