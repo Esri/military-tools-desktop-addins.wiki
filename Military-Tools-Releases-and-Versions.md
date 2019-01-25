@@ -1,10 +1,42 @@
-This page is intended to record/track the major releases and associated dependencies/versions. These release items should correspond with those on the [ArcGIS for Defense Download Site.](http://appsforms.esri.com/products/download/#ArcGIS_for_Defense)
+# Military Tools for ArcGIS Releases
+
+This page is intended to record/track the major releases and associated dependencies/versions. 
+
+These release items should correspond with those on  
+
+1. [Military Tools for ArcGIS Solutions Site](http://solutions.arcgis.com/defense/help/military-tools/)
+2. [ArcGIS for Defense Download Site.](http://appsforms.esri.com/products/download/#ArcGIS_for_Defense)
+
+
+## January, 2019
+
+Supports: ArcGIS 10.3.1 - 10.6.1, Pro 2.1-2.3
+
+| Component | ArcMap Addin Version | Pro Addin Version |
+|--- | --- | --- |
+| Military Tools for ArcGIS   | 3.3.0.199  | 3.3.0.199 |
+| Coordinate Conversion   | 2.4.0.25 | 4.2.0.25 |
+| Distance and Direction | 2.3.0.30 | 4.1.0.30 |
+| Military Symbol Editor | N/A | 4.2.0.41 |
+| Visibility | 4.0.1.13 | 4.2.1.13 |
+
+## September, 2018
+
+Supports: ArcGIS 10.3.1 - 10.6.1, Pro 2.1-2.2
+
+Note: There was an update in October, 2018 due to a certificate expiration issue, however the software or versions did not change.
+
+| Component | ArcMap Addin Version | Pro Addin Version |
+|--- | --- | --- |
+| Military Tools for ArcGIS   | 3.2.0.177  | 3.2.0.177 |
+| Coordinate Conversion   | 2.3.1.16 | 4.1.1.16 |
+| Distance and Direction | 2.2.1.6 | 4.0.0.6 |
+| Military Symbol Editor   | N/A | 4.1.0.11 |
+| Visibility | 4.0.0.11 | 4.2.0.11 |
+
+____
 
 ## June, 2018
-
-Title: Military Tools for ArcGIS
-
-Date: June, 2018
 
 Included Components/Versions  
 
@@ -25,10 +57,8 @@ Included Components/Versions
 ## Version 2.0 / June, 2017
 
 Title: Military Tools for ArcGIS
-
 Date: June, 2017
-
-Version: 2.0 
+Version:2.0  
 
 Included Components/Versions  
 
@@ -54,9 +84,7 @@ Included Components/Versions
 ## Version 1.1 / May, 2017
 
 Title: Military Tools for ArcGIS
-
 Date: May, 2017
-
 Version: 1.1  
 
 Included Components/Versions  
@@ -74,9 +102,7 @@ Included Components/Versions
 ## Version 1.0 / January, 2017
 
 Title: Military Tools for ArcGIS
-
 Date: January, 2017
-
 Version: 1.0  
 
 Included Components/Versions  
