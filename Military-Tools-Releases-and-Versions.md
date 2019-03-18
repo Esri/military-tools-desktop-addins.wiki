@@ -11,13 +11,13 @@ These release items should correspond with those on
 
 Supports: ArcGIS 10.3.1-10.6.1, Pro 2.1-2.3
 
-| Component | ArcMap Addin Version | Pro Addin Version |Conda Version
+| Component | ArcMap Addin Version | Pro Addin Version | Conda Version |
 |--- | --- | --- | --- |
 | Military Tools for ArcGIS   | 3.4.0  | 3.4.0 | 3.4.0 |
 | Coordinate Conversion   | 2.5.0 | 4.3.0 | |
 | Distance and Direction | 2.3.1 | 4.1.1 | |
 | Military Symbol Editor | N/A | 4.2.1 | |
-| Visibility | 4.0.1 | 4.2.1 | |
+| Visibility | 4.0.2 | 4.2.2 | |
 
 ## February, 2019 
 
