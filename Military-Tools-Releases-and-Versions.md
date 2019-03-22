@@ -7,17 +7,29 @@ These release items should correspond with those on
 1. [Military Tools for ArcGIS Solutions Site](http://solutions.arcgis.com/defense/help/military-tools/)
 2. [ArcGIS for Defense Download Site](http://appsforms.esri.com/products/download/#ArcGIS_for_Defense)
 
-## March, 2019 (Next Planned Release)
+## June, 2019 (TBD / PROPOSED)
 
 Supports: ArcGIS 10.3.1-10.6.1, Pro 2.1-2.3
 
 | Component | ArcMap Addin Version | Pro Addin Version | Conda Version |
 |--- | --- | --- | --- |
-| Military Tools for ArcGIS   | 3.4.0  | 3.4.0 | 3.4.0 |
-| Coordinate Conversion   | 2.5.0 | 4.3.0 | |
-| Distance and Direction | 2.3.1 | 4.1.1 | |
-| Military Symbol Editor | N/A | 4.2.1 | |
-| Visibility | 4.0.2 | 4.2.2 | |
+| Military Tools for ArcGIS   | 3.4.1 | 3.4.1 | 3.4.1 |
+| Coordinate Conversion   | 2.5.1 | 4.3.1 | |
+| Distance and Direction | 2.3.2 | 4.1.2 | |
+| Military Symbol Editor | N/A | 4.2.2 | |
+| Visibility | 4.0.3 | 4.2.3 | |
+
+## March, 2019
+
+Supports: ArcGIS 10.3.1-10.6.1, Pro 2.1-2.3
+
+| Component | ArcMap Addin Version | Pro Addin Version | Conda Version |
+|--- | --- | --- | --- |
+| Military Tools for ArcGIS   | 3.4.0.227  | 3.4.0.227 | 3.4.0 |
+| Coordinate Conversion   | 2.5.0.46 | 4.3.0.46 | |
+| Distance and Direction | 2.3.1.49 | 4.1.1.49 | |
+| Military Symbol Editor | N/A | 4.2.1.59 | |
+| Visibility | 4.0.2.28 | 4.2.2.28 | |
 
 ## February, 2019 
 
