@@ -13,10 +13,10 @@ Supports: ArcGIS **10.4-10.7**, Pro **2.2-2.4**
 
 | Component | ArcMap Addin Version | Pro Addin Version | Conda Version |
 |--- | --- | --- | --- |
-| Military Tools for ArcGIS   | 3.4.1 | 3.4.1 | 3.4.1 |
+| Military Tools for ArcGIS   | 3.5.0 | 3.5.0 | 3.5.0 |
 | Coordinate Conversion   | 2.5.1 | 4.3.1 | |
 | Distance and Direction | 2.3.2 | 4.1.2 | |
-| Military Symbol Editor | N/A | 4.2.2 | |
+| Military Symbol Editor | N/A | 4.3.0 | |
 | Visibility | 4.0.3 | 4.2.3 | |
 
 ## March, 2019
