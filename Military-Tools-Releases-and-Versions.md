@@ -9,7 +9,7 @@ These release items should correspond with those on
 
 ## June, 2019 (TBD / PROPOSED)
 
-Supports: ArcGIS **10.4-10.7**, Pro **2.2-2.4**
+Supports: ArcGIS **10.4.1-10.7.1**, Pro **2.2-2.4**
 
 | Component | ArcMap Addin Version | Pro Addin Version | Conda Version |
 |--- | --- | --- | --- |
