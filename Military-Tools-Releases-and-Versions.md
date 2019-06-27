@@ -7,7 +7,7 @@ These release items should correspond with those on
 1. [Military Tools for ArcGIS Solutions Site](http://solutions.arcgis.com/defense/help/military-tools/)
 2. [ArcGIS for Defense Download Site](http://appsforms.esri.com/products/download/#ArcGIS_for_Defense)
 
-## June, 2019 (TBD / PROPOSED)
+## June, 2019
 
 Supports: ArcGIS **10.4.1-10.7.1**, Pro **2.2-2.4**
 
