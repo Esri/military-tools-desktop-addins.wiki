@@ -16,8 +16,8 @@ Supports: ArcGIS **10.4.1-10.7.1**, Pro **2.2-2.4**
 | Military Tools for ArcGIS   | 3.5.0.317 | 3.5.0.317 | 3.5.0 |
 | Coordinate Conversion   | 2.6.0. | 4.4.0. | |
 | Distance and Direction | 2.4.0. | 4.2.0. | |
-| Military Symbol Editor | N/A | 4.3.0 | |
-| Visibility | 4.0.3. | 4.2.3. | |
+| Military Symbol Editor | N/A | 4.3.0.121 | |
+| Visibility | 4.0.3.69 | 4.2.3.69 | |
 
 ## March, 2019
 
