@@ -18,6 +18,7 @@ Supports: ArcGIS **10.4.1-10.8**, Pro **2.2-2.5**
 | Distance and Direction | 2.4.2.x | 4.2.2.x | |
 | Military Symbol Editor | N/A | 4.4.1.x | |
 | Visibility | 4.0.5.x | 4.2.5.x | |
+
 _updated 12Nov2019 1245 EST build numbers are blank as we have not started building for the 3.6.1 release_
 ## October, 2019
 
