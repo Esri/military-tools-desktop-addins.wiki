@@ -7,6 +7,18 @@ These release items should correspond with those on
 1. [Military Tools for ArcGIS Solutions Site](http://solutions.arcgis.com/defense/help/military-tools/)
 2. [ArcGIS for Defense Download Site](http://appsforms.esri.com/products/download/#ArcGIS_for_Defense)
 
+## January, 2020
+
+Supports: ArcGIS **10.4.1-10.8**, Pro **2.2-2.5**
+
+| Component | ArcMap Addin Version | Pro Addin Version | Conda Version |
+|--- | --- | --- | --- |
+| Military Tools for ArcGIS   | 3.6.1.x | 3.6.1.x | 3.6.0 |
+| Coordinate Conversion   | 2.6.2.x | 4.4.2.x | |
+| Distance and Direction | 2.4.2.x | 4.2.2.x | |
+| Military Symbol Editor | N/A | 4.4.1.x | |
+| Visibility | 4.0.5.x | 4.2.5.x | |
+
 ## October, 2019
 
 Supports: ArcGIS **10.4.1-10.7.1**, Pro **2.2-2.4**
